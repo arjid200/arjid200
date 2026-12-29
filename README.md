@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner-v2.svg" alt="Arjid Biju — Oracle Red Bull Racing Minimalist Theme" width="100%" />
+  <img src="./assets/banner-v3.svg" alt="Arjid Biju — Oracle Red Bull Racing Minimalist Theme" width="100%" />
 </div>
 
 <br />

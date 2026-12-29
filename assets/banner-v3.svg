@@ -33,9 +33,6 @@
   </defs>
 
   <style>
-    .display {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
-    }
     .mono {
       font-family: ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, monospace;
     }
@@ -95,13 +92,24 @@
     <circle cx="64" cy="0" r="4.5" class="light-5" filter="url(#glowRed)" />
   </g>
 
-  <!-- Wide bold motorsport display title -->
-  <text x="46" y="102" fill="#FFFFFF" font-size="40" font-weight="800" letter-spacing="5" class="display">ARJID BIJU</text>
+  <!-- Space Grotesk Bold (exact portfolio hero font) as vector paths -->
+  <g id="hero-title">
+        <path d="M18 0 202 700H432L616 0H480L442 154H192L154 0ZM223 276H411L326 617H308Z" transform="translate(46.0, 104.0) scale(0.046000, -0.046000)" fill="#FFFFFF" />
+    <path d="M66 0V700H370Q436 700 485.0 677.0Q534 654 561.0 612.0Q588 570 588 513V501Q588 438 558.0 399.0Q528 360 484 342V324Q524 322 546.0 296.5Q568 271 568 229V0H436V210Q436 234 423.5 249.0Q411 264 382 264H198V0ZM198 384H356Q403 384 429.5 409.5Q456 435 456 477V487Q456 529 430.0 554.5Q404 580 356 580H198Z" transform="translate(76.96, 104.0) scale(0.046000, -0.046000)" fill="#FFFFFF" />
+    <path d="M267 -14Q159 -14 95.5 45.0Q32 104 32 210V276H164V210Q164 163 190.0 136.5Q216 110 263 110Q307 110 331.5 136.0Q356 162 356 210V580H236V700H568V580H488V210Q488 101 429.0 43.5Q370 -14 267 -14Z" transform="translate(107.84, 104.0) scale(0.046000, -0.046000)" fill="#FFFFFF" />
+    <path d="M66 0V700H198V0Z" transform="translate(137.7, 104.0) scale(0.046000, -0.046000)" fill="#FFFFFF" />
+    <path d="M46 0V116H138V584H46V700H334Q475 700 548.5 628.5Q622 557 622 416V284Q622 143 548.5 71.5Q475 0 334 0ZM270 120H336Q416 120 453.0 162.0Q490 204 490 280V420Q490 497 453.0 538.5Q416 580 336 580H270Z" transform="translate(151.64, 104.0) scale(0.046000, -0.046000)" fill="#FFFFFF" />
+    <path d="M46 0V116H138V584H46V700H406Q470 700 517.5 678.5Q565 657 591.5 617.5Q618 578 618 523V513Q618 465 600.0 434.5Q582 404 557.5 387.5Q533 371 511 364V346Q533 340 559.0 323.5Q585 307 603.5 276.0Q622 245 622 195V185Q622 127 595.0 85.5Q568 44 520.5 22.0Q473 0 410 0ZM270 120H394Q437 120 463.5 141.0Q490 162 490 201V211Q490 250 464.0 271.0Q438 292 394 292H270ZM270 412H392Q433 412 459.5 433.0Q486 454 486 491V501Q486 539 460.0 559.5Q434 580 392 580H270Z" transform="translate(197.56, 104.0) scale(0.046000, -0.046000)" fill="#FFFFFF" />
+    <path d="M66 0V700H198V0Z" transform="translate(229.9, 104.0) scale(0.046000, -0.046000)" fill="#FFFFFF" />
+    <path d="M267 -14Q159 -14 95.5 45.0Q32 104 32 210V276H164V210Q164 163 190.0 136.5Q216 110 263 110Q307 110 331.5 136.0Q356 162 356 210V580H236V700H568V580H488V210Q488 101 429.0 43.5Q370 -14 267 -14Z" transform="translate(243.85, 104.0) scale(0.046000, -0.046000)" fill="#FFFFFF" />
+    <path d="M336 -14Q250 -14 188.5 17.5Q127 49 94.5 107.5Q62 166 62 246V700H194V242Q194 178 230.5 141.0Q267 104 336 104Q405 104 441.5 141.0Q478 178 478 242V700H610V246Q610 166 577.5 107.5Q545 49 483.5 17.5Q422 -14 336 -14Z" transform="translate(273.71, 104.0) scale(0.046000, -0.046000)" fill="#FFFFFF" />
+    <circle cx="312.4" cy="99" r="5" fill="#E10600" />
+  </g>
 
   <!-- Minimalist Red + Yellow accent bar -->
-  <rect x="46" y="118" width="42" height="3" rx="1.5" fill="#E10600" />
-  <rect x="93" y="118" width="20" height="3" rx="1.5" fill="#FCD700" />
+  <rect x="46" y="122" width="42" height="3" rx="1.5" fill="#E10600" />
+  <rect x="93" y="122" width="20" height="3" rx="1.5" fill="#FCD700" />
 
   <!-- Clean role & location -->
-  <text x="46" y="152" fill="#94A3B8" font-size="12.5" letter-spacing="1.6" class="mono">SOFTWARE DEVELOPER  ·  WEB &amp; ANDROID TV  ·  KOCHI</text>
+  <text x="46" y="156" fill="#94A3B8" font-size="12.5" letter-spacing="1.6" class="mono">DEVELOPER  ·  VIDEO EDITOR  ·  KOCHI</text>
 </svg>
