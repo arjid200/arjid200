@@ -43,14 +43,3 @@
   <img src="https://img.shields.io/badge/Android_TV-091022?style=flat-square&logo=android&logoColor=FCD700" alt="Android TV" />
   <img src="https://img.shields.io/badge/Cloudflare_Workers-091022?style=flat-square&logo=cloudflareworkers&logoColor=E10600" alt="Cloudflare Workers" />
 </p>
-
-<div align="center">
-  <img src="./assets/divider.svg" alt="divider" width="100%" />
-</div>
-
-### Telemetry
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=arjid200&show_icons=true&bg_color=060913&border_color=16213E&title_color=FCD700&text_color=CBD5E1&icon_color=E10600&border_radius=12" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arjid200&layout=compact&bg_color=060913&border_color=16213E&title_color=FCD700&text_color=CBD5E1&border_radius=12" alt="Top Languages" />
-</div>
